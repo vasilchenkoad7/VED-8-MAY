@@ -1,0 +1,13 @@
+{
+  "name": "ved-negotiations-final",
+  "version": "4.0.0",
+  "description": "ВЭД-Переговоры — финальная версия",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18.0.0" },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.4",
+    "better-sqlite3": "^9.4.3"
+  }
+}
